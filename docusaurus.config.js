@@ -13,7 +13,7 @@ const config = {
 
   // ЗАМЕНИТЕ на ваши реальные значения
   url: 'https://test-org.github.io',
-  baseUrl: '/docusaurus-wiki-content/',
+  baseUrl: '/',
   organizationName: 'test-org',
   projectName: 'https://github.com/max-belousov/docusaurus-wiki-content',
   deploymentBranch: 'gh-pages',
