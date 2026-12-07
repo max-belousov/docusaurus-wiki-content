@@ -49,7 +49,7 @@ const config = {
         docs: {
           sidebarPath: './sidebars.js',
           editUrl:
-            'https://github.com/test-org/https://github.com/max-belousov/docusaurus-wiki-content/tree/main/',
+            'https://github.com/max-belousov/docusaurus-wiki-content/tree/main/',
         },
         blog: false,
         theme: {
